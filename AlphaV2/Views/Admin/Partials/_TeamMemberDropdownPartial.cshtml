@@ -1,0 +1,13 @@
+﻿@model string 
+<!-- memberId -->
+
+<div class="dropdown-menu">
+    <button class="dropdown-item" onclick="openEditMemberModal('@Model')">
+        <img src="~/images/edit-icon.svg" alt="Edit" />
+        Edit
+    </button>
+    <button class="dropdown-item delete" onclick="deleteMember('@Model')">
+        <img src="~/images/delete-icon.svg" alt="Delete" />
+        Delete
+    </button>
+</div>

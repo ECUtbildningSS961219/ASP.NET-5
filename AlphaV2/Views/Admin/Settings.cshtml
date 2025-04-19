@@ -1,0 +1,13 @@
+@model IEnumerable<Domain.Models.Member>
+@{
+    ViewData["Title"] = "Admin Settings";
+    Layout = "_Layout";
+}
+
+<div class="Admin-container">
+    <div class="Admin-row">
+        <div class="Admin-col">
+            <partial name="Partials/_AdminSettingsPartial" model="Model" />
+        </div>
+    </div>
+</div>

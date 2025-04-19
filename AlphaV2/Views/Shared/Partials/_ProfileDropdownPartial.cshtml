@@ -1,0 +1,21 @@
+@* Views/Shared/Partials/_ProfileDropdownPartial.cshtml *@
+<div class="profile-dropdown-content">
+    <div class="profile-header">
+        <img src="@(User.FindFirst("ProfileImage")?.Value ?? "/images/default-avatar.png")" alt="Profile" class="profile-dropdown-avatar" />
+        <div class="profile-info">
+            <div class="profile-name">@User.Identity?.Name</div>
+            <div class="profile-email">@User.FindFirst("Email")?.Value</div>
+        </div>
+    </div>
+    <hr />
+    <button type="button" class="profile-dropdown-item" onclick="toggleSettingsDropdown()">
+        <i class="fas fa-cog"></i>
+        <span>Settings</span>
+    </button>
+    <form asp-controller="Auth" asp-action="Logout" method="post" class="profile-logout-form">
+        <button type="submit" class="profile-logout-button">
+            <i class="fas fa-sign-out-alt"></i>
+            <span>Logout</span>
+        </button>
+    </form>
+</div> 

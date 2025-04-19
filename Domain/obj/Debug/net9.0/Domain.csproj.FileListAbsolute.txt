@@ -1,0 +1,12 @@
+C:\VSC\WebApp\Domain\bin\Debug\net9.0\Domain.deps.json
+C:\VSC\WebApp\Domain\bin\Debug\net9.0\Domain.dll
+C:\VSC\WebApp\Domain\bin\Debug\net9.0\Domain.pdb
+C:\VSC\WebApp\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\VSC\WebApp\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+C:\VSC\WebApp\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+C:\VSC\WebApp\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+C:\VSC\WebApp\Domain\obj\Debug\net9.0\Domain.dll
+C:\VSC\WebApp\Domain\obj\Debug\net9.0\refint\Domain.dll
+C:\VSC\WebApp\Domain\obj\Debug\net9.0\Domain.pdb
+C:\VSC\WebApp\Domain\obj\Debug\net9.0\ref\Domain.dll
+C:\VSC\WebApp\Domain\obj\Debug\net9.0\Domain.sourcelink.json

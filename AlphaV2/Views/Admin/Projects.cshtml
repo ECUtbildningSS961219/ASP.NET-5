@@ -1,0 +1,123 @@
+﻿@model ProjectViewModel
+
+@{
+    ViewData["Title"] = "Projects";
+}
+
+<section id="projects">
+    <div class="page-header">
+        <h1>@ViewData["Title"]</h1>
+
+        @if (User.IsInRole("Administrator"))
+        {
+            <button class="btn btn-blue btn-add" onclick="openAddProjectModal()">Add Project</button>
+        }
+    </div>
+
+        <div class="project-tabs">
+            <button class="tab-button active" data-filter="all">
+                All [@ViewBag.ProjectCounts.All]
+            </button>
+            <button class="tab-button" data-filter="started">
+                STARTED [@ViewBag.ProjectCounts.Started]
+            </button>
+            <button class="tab-button" data-filter="completed">
+                COMPLETED [@ViewBag.ProjectCounts.Completed]
+            </button>
+        </div>
+
+    <div class="projects-grid">
+        @if (Model.Projects?.Result?.Any() == true)
+        {
+            foreach (var project in Model.Projects.Result)
+            {
+                var isCompleted = project.EndDate < DateTime.Today;
+                var status = isCompleted ? "completed" : "started";
+                <div class="project-card" data-status="@status" data-id="@project.Id">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <img src="@(!string.IsNullOrEmpty(project.Image) ? project.Image : "/images/default-project-icon.svg")"
+                                 alt="Project Icon" />
+                        </div>
+                        <div class="project-info">
+                            <h4 class="project-title">@project.ProjectName</h4>
+                            <p class="project-client">@(project.Client?.Name ?? "No Client")</p>
+                        </div>
+                        @if (User.IsInRole("Administrator"))
+                        {
+                            <button class="dots-button" onclick="toggleProjectDropdown('@project.Id', event)">&#8942;</button>
+                            <div class="dropdown-wrapper" id="projectDropdown-@project.Id" style="display: none;">
+                                <div class="dropdown-content">
+                                    <a href="#" onclick="openEditProjectModal('@project.Id'); return false;">
+                                        <i class="fa-solid fa-pen"></i> Edit Project
+                                    </a>
+                                    <a href="#" onclick="openTeamMemberSelector('@project.Id'); return false;">
+                                        <i class="fa-solid fa-user-plus"></i> Add Member
+                                    </a>
+                                    <a href="#" onclick="deleteProject('@project.Id'); return false;" class="text-danger delete-btn">
+                                        <i class="fa-solid fa-trash"></i> Delete Project
+                                    </a>
+                                </div>
+                            </div>
+                        }
+                    </div>
+
+                    <div class="project-description">
+                        <div class="ql-editor">@Html.Raw(project.Description)</div>
+                    </div>
+
+                    <div class="project-footer">
+                        @{
+                            var remaining = (project.EndDate - DateTime.Today).Days;
+                            string deadlineText;
+                            string deadlineClass;
+                            
+                            if (remaining <= 0) {
+                                deadlineText = "Completed";
+                                deadlineClass = "text-danger";
+                            } else if (remaining <= 7) {
+                                deadlineText = $"{remaining} days left";
+                                deadlineClass = "text-danger";
+                            } else {
+                                var weeks = Math.Ceiling(remaining / 7.0);
+                                deadlineText = $"{weeks} {(weeks == 1 ? "week" : "weeks")} left";
+                                deadlineClass = "text-weeks";
+                            }
+                        }
+                        <div class="project-deadline @deadlineClass">
+                            <i class="fa-solid fa-clock"></i>
+                            <span>@deadlineText</span>
+                        </div>
+
+                        <div class="project-avatars">
+                            @if (project.Members?.Any() == true)
+                            {
+                                foreach (var member in project.Members)
+                                {
+                                    <img src="@(string.IsNullOrEmpty(member.ProfileImage) ? "/images/avatar-male.svg" : "/uploads/" + member.ProfileImage)" 
+                                         class="avatar" 
+                                         alt="@member.FirstName @member.LastName" />
+                                }
+                            }
+                            else
+                            {
+                                <span class="no-members">No members assigned</span>
+                            }
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <p>No projects found.</p>
+        }
+    </div>
+    <div id="editProjectModalContainer"></div>
+</section>
+
+@if (User.IsInRole("Administrator"))
+{
+    <partial name="Partials/_AddProjectPartial" model="Model" />
+    <partial name="Partials/_EditProjectPartial" model="Model" />
+}

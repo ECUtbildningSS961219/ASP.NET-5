@@ -1,0 +1,29 @@
+﻿@* Views/Shared/Partials/_SettingsDropdownPartial.cshtml *@
+<div class="settings-dropdown-content">
+    <div class="settings-header">
+        <img src="@(string.IsNullOrEmpty(User.FindFirst("ProfileImage")?.Value) ? "/images/default-avatar.png" : "/uploads/" + User.FindFirst("ProfileImage")?.Value)" 
+             alt="Avatar" 
+             class="settings-avatar" />
+        <div class="settings-name" title="@User.Identity?.Name">
+            @User.Identity?.Name
+        </div>
+    </div>
+
+    <div class="settings-toggle">
+        <span class="settings-toggle-label">
+            <i class="fas fa-cog"></i> Dark Mode
+        </span>
+        <label class="switch">
+            <input type="checkbox" id="darkModeToggle" />
+            <span class="slider round"></span>
+        </label>
+    </div>
+
+    <hr />
+
+    <form method="post" asp-controller="Auth" asp-action="Logout" class="settings-logout-form">
+        <button type="submit" class="settings-logout-button">
+            <i class="fas fa-sign-out-alt"></i> Logout
+        </button>
+    </form>
+</div>

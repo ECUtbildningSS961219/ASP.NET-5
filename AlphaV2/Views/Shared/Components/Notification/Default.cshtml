@@ -1,0 +1,32 @@
+﻿@model List<NotificationModel>
+
+<div class="notification-dropdown-inner">
+    <div class="notification-header">
+        <span class="notification-title">Notifications</span>
+        <span class="notification-count">@Model?.Count</span>
+    </div>
+
+    <ul class="notification-list">
+        @if (Model != null && Model.Any())
+        {
+            foreach (var notification in Model)
+            {
+                <li class="notification-item">
+                    <img src="@Url.Content(string.IsNullOrEmpty(notification.AvatarUrl) ? "~/images/default-avatar.png" : "~/uploads/" + notification.AvatarUrl)" alt="User" class="notification-avatar" />
+                    <div class="notification-content">
+                        <div class="notification-message">@notification.Message</div>
+                        <div class="notification-time">@notification.Timestamp.ToShortTimeString()</div>
+                    </div>
+                </li>
+            }
+        }
+        else
+        {
+            <li class="notification-empty">No new notifications</li>
+        }
+    </ul>
+</div>
+
+@section Scripts {
+    <script src="~/js/site.js" asp-append-version="true"></script>
+}

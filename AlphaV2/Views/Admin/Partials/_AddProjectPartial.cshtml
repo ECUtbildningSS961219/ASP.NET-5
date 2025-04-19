@@ -1,0 +1,91 @@
+﻿@model ProjectViewModel
+
+<div id="addProjectModal" class="modal" style="display: none;">
+    <div class="modal-content project-modal">
+        <button type="button" class="modal-close" onclick="closeAddProjectModal()">×</button>
+        <div class="modal-header">
+            <h2>Add Project</h2>
+        </div>
+
+        <div class="modal-body">
+            <form asp-action="AddProject" method="post" enctype="multipart/form-data">
+                <div class="project-icon-preview">
+                    <img src="/images/default-project-icon.svg" alt="Project Icon" />
+                    <input type="file" class="project-image-upload" name="ImageFile" accept="image/*" />
+                </div>
+
+                <div class="form-group">
+                    <label>Project Name</label>
+                    <input asp-for="AddProject.ProjectName" class="form-control" placeholder="Project Name" />
+                </div>
+
+                <div class="form-group">
+                    <label>Client</label>
+                    <input asp-for="AddProject.ClientName" class="form-control" placeholder="Client Name" />
+                </div>
+
+                <div class="form-group">
+                    <label>Description</label>
+                    <div id="addProjectDescriptionEditor" class="quill-editor" data-placeholder="Type something..."></div>
+                    <div id="addProjectToolbar" class="quill-toolbar">
+                        <button class="ql-bold">B</button>
+                        <button class="ql-italic">I</button>
+                        <button class="ql-underline">U</button>
+                        <button class="ql-align" value="">
+                            <i class="fas fa-align-left"></i>
+                        </button>
+                        <button class="ql-align" value="center">
+                            <i class="fas fa-align-center"></i>
+                        </button>
+                        <button class="ql-align" value="right">
+                            <i class="fas fa-align-right"></i>
+                        </button>
+                        <button class="ql-list" value="ordered">
+                            <i class="fas fa-list-ol"></i>
+                        </button>
+                        <button class="ql-list" value="bullet">
+                            <i class="fas fa-list-ul"></i>
+                        </button>
+                        <button class="ql-link">
+                            <i class="fas fa-link"></i>
+                        </button>
+                    </div>
+                    <input type="hidden" asp-for="AddProject.Description" id="addProjectDescription" value="@Html.Raw(Model.AddProject.Description)" />
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group col">
+                        <label>Start Date</label>
+                        <input type="text" class="form-control date-input" id="startDateDisplay" readonly />
+                        <input asp-for="AddProject.StartDate" type="hidden" id="startDateHidden" />
+                    </div>
+                    <div class="form-group col">
+                        <label>End Date</label>
+                        <input type="text" class="form-control date-input" id="endDateDisplay" readonly />
+                        <input asp-for="AddProject.EndDate" type="hidden" id="endDateHidden" />
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Members</label>
+                    <div class="member-input-wrapper">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Budget</label>
+                    <div class="input-group">
+                        <span class="input-group-text">$</span>
+                        <input asp-for="AddProject.Budget" class="form-control" type="number" step="0.01" min="0" placeholder="0.00" />
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-blue full-width">Create</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/site.js" asp-append-version="true"></script>
+}

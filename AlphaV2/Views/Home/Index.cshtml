@@ -1,0 +1,26 @@
+@{
+    ViewData["Title"] = "Home";
+    Layout = "_Layout";
+}
+
+<div class="home-container">
+    <div class="home-hero">
+        <div class="home-content">
+            <h1>Welcome to AlphaV2</h1>
+            <p class="lead">Your comprehensive project management solution</p>
+            <p>Add your project and manage your team with ease.</p>
+            
+            @if (User?.Identity?.IsAuthenticated == false)
+            {
+                <div class="home-actions">
+                    <a asp-controller="Auth" asp-action="AdminLogin" class="btn btn-primary btn-lg">
+                        <i class="fas fa-sign-in-alt"></i> Login
+                    </a>
+                    <a asp-controller="Auth" asp-action="SignUp" class="btn btn-outline-primary btn-lg">
+                        <i class="fas fa-user-plus"></i> Sign Up
+                    </a>
+                </div>
+            }
+        </div>
+    </div>
+</div> 

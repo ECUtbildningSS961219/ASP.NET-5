@@ -1,0 +1,14 @@
+﻿@model string
+
+<div class="dropdown-menu">
+    <button class="dropdown-item" onclick="openEditProjectModal('@Model')">
+        <i class="fa fa-pen"></i> Edit
+    </button>
+    <button class="dropdown-item">
+        <i class="fa fa-user-plus"></i> Add Member
+    </button>
+    <hr />
+    <button class="dropdown-item delete" onclick="deleteProject('@Model')">
+        <i class="fa fa-trash"></i> Delete Project
+    </button>
+</div>

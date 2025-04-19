@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\AlphaV2.props" />
+</Project>

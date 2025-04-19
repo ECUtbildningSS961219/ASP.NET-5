@@ -1,0 +1,40 @@
+@{
+    ViewData["Title"] = "Admin Settings";
+}
+
+@model IEnumerable<Domain.Models.Member>
+
+<table class="admin-table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var user in Model)
+        {
+            <tr>
+                <td>@user.FirstName @user.LastName</td>
+                <td>@user.Email</td>
+                <td>
+                    <form method="post" asp-action="PromoteToAdmin" asp-controller="Admin">
+                        <input type="hidden" name="email" value="@user.Email" />
+                        <button type="submit" class="btn btn-sm btn-success">Promote</button>
+                    </form>
+
+                    <form method="post" asp-action="DemoteFromAdmin" asp-controller="Admin">
+                        <input type="hidden" name="userId" value="@user.Id" />
+                        <button type="submit" class="btn btn-sm btn-danger">Demote</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
+@section Scripts {
+    <script src="~/js/admin-settings.js"></script>
+} 

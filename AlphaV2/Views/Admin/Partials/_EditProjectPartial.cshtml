@@ -1,0 +1,101 @@
+﻿@model ProjectViewModel
+
+<div id="editProjectModal" class="modal" style="display: none;">
+    <div class="modal-content project-modal">
+        <button type="button" class="modal-close" onclick="closeEditProjectModal()">×</button>
+        <div class="modal-header">
+            <h2>Edit Project</h2>
+        </div>
+
+        <div class="modal-body">
+            <form asp-action="UpdateProject" method="post" enctype="multipart/form-data">
+                <input type="hidden" asp-for="AddProject.Id" />
+                <input type="hidden" asp-for="AddProject.ClientId" />
+                <input type="hidden" asp-for="AddProject.Image" />
+
+                <div class="project-icon-preview">
+                    <img src="@(Model.AddProject.Image ?? "/images/default-project-icon.svg")" alt="Project Icon" />
+                    <input type="file" class="project-image-upload" name="ImageFile" accept="image/*" />
+                </div>
+
+                <div class="form-group">
+                    <label>Project Name</label>
+                    <input asp-for="AddProject.ProjectName" class="form-control" placeholder="Project Name" />
+                </div>
+
+                <div class="form-group">
+                    <label>Client</label>
+                    <input asp-for="AddProject.ClientName" class="form-control" placeholder="Client Name" />
+                </div>
+
+                <div class="form-group">
+                    <label>Description</label>
+                    <div id="editProjectDescriptionEditor" class="quill-editor" data-placeholder="Type something..."></div>
+                    <div id="editProjectToolbar" class="quill-toolbar">
+                        <button class="ql-bold">B</button>
+                        <button class="ql-italic">I</button>
+                        <button class="ql-underline">U</button>
+                        <button class="ql-align" value="">
+                            <i class="fas fa-align-left"></i>
+                        </button>
+                        <button class="ql-align" value="center">
+                            <i class="fas fa-align-center"></i>
+                        </button>
+                        <button class="ql-align" value="right">
+                            <i class="fas fa-align-right"></i>
+                        </button>
+                        <button class="ql-list" value="ordered">
+                            <i class="fas fa-list-ol"></i>
+                        </button>
+                        <button class="ql-list" value="bullet">
+                            <i class="fas fa-list-ul"></i>
+                        </button>
+                        <button class="ql-link">
+                            <i class="fas fa-link"></i>
+                        </button>
+                    </div>
+                    <input type="hidden" asp-for="AddProject.Description" id="editProjectDescription" value="@Html.Raw(Model.AddProject.Description)" />
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group col">
+                        <label>Start Date</label>
+                        <input type="text" class="form-control date-input" id="editStartDateDisplay" readonly />
+                        <input asp-for="AddProject.StartDate" type="hidden" id="editStartDateHidden" />
+                    </div>
+                    <div class="form-group col">
+                        <label>End Date</label>
+                        <input type="text" class="form-control date-input" id="editEndDateDisplay" readonly />
+                        <input asp-for="AddProject.EndDate" type="hidden" id="editEndDateHidden" />
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Members</label>
+                    <div class="edit-member-input-wrapper">
+                        <div class="edit-member-input-group">
+                            <div class="edit-selected-members"></div>
+                            <input type="text" class="edit-member-search-input" placeholder="Search members..." />
+                        </div>
+                        <div class="edit-member-suggestions"></div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Budget</label>
+                    <div class="input-group">
+                        <span class="input-group-text">$</span>
+                        <input asp-for="AddProject.Budget" class="form-control" type="number" step="0.01" min="0" placeholder="0.00" />
+                    </div>
+                    <small class="text-muted">Current budget: @Model.AddProject.Budget.ToString("C")</small>
+                </div>
+
+                <button type="submit" class="btn btn-blue full-width">Save</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/site.js" asp-append-version="true"></script>
+}

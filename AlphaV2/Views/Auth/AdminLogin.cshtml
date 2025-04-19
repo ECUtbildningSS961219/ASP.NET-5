@@ -1,0 +1,73 @@
+@model MemberLoginForm
+
+@{
+    Layout = "_Layout_CenterScreen";
+    ViewData["Title"] = "Admin Login";
+}
+
+<div class="admin-login-container">
+    <div class="admin-login-left">
+        <h1>Welcome to</h1>
+        <h2>Admin Panel</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ullamcorper nisl erat, vel convallis elit fermentum pellentesque. Sed mollis velit facilisis facilisis viverra.</p>
+    </div>
+
+    <div class="admin-login-right">
+        <section id="admin-login">
+            <h1>@ViewData["Title"]</h1>
+
+            <a asp-controller="Auth" asp-action="GoogleLogin" class="btn-google">
+                <img src="~/images/google.svg" alt="Google" />
+                <span>Login with Google</span>
+            </a>
+
+            <div class="or-separator">
+                <span>or</span>
+            </div>
+
+            <form asp-controller="Auth" asp-action="AdminLogin" method="post" novalidate enctype="multipart/form-data">
+                <input type="hidden" name="returnUrl" value="@ViewBag.ReturnUrl" />
+
+                <div class="form-group">
+                    <label asp-for="Email">Email</label>
+                    <input asp-for="Email" type="email" placeholder="Enter your email" />
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="Password">Password</label>
+                    <div class="password-input-wrapper">
+                        <input asp-for="Password" type="password" placeholder="Enter your password" />
+                        <button type="button" class="password-toggle-btn" onclick="togglePassword('Password')">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <span asp-validation-for="Password" class="text-danger"></span>
+                </div>
+
+                @if (!string.IsNullOrEmpty(ViewBag?.ErrorMessage))
+                {
+                    <div class="alert-notification error">
+                        @ViewBag?.ErrorMessage
+                    </div>
+                }
+
+                <div class="remember-me-group">
+                    <div class="left-section">
+                        <input asp-for="IsPersistent" type="checkbox" />
+                        <label asp-for="IsPersistent">Keep me logged in</label>
+                    </div>
+                    <a asp-controller="Auth" asp-action="ChangePassword" class="forgot-password">Forgot Password?</a>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn btn-blue btn-submit full-width">Log In</button>
+                </div>
+
+                <div class="form-footer">
+                    <span>Don't have an account?</span>
+                    <a asp-controller="Auth" asp-action="SignUp">Sign Up</a>
+                </div>
+            </form>
+        </section>
+    </div>
+</div> 

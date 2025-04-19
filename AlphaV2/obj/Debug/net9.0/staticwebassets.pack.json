@@ -1,0 +1,461 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\css\\dark-theme.css",
+      "PackagePath": "staticwebassets\\css\\dark-theme.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Align-Left.svg",
+      "PackagePath": "staticwebassets\\images\\Align-Left.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Align-Right.svg",
+      "PackagePath": "staticwebassets\\images\\Align-Right.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Avatar-female.svg",
+      "PackagePath": "staticwebassets\\images\\Avatar-female.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Avatar3.svg",
+      "PackagePath": "staticwebassets\\images\\Avatar3.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Avatar5.svg",
+      "PackagePath": "staticwebassets\\images\\Avatar5.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Header-Avatar.svg",
+      "PackagePath": "staticwebassets\\images\\Header-Avatar.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Hide.svg",
+      "PackagePath": "staticwebassets\\images\\Hide.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Link.svg",
+      "PackagePath": "staticwebassets\\images\\Link.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\List.svg",
+      "PackagePath": "staticwebassets\\images\\List.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Logout.svg",
+      "PackagePath": "staticwebassets\\images\\Logout.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Notification.svg",
+      "PackagePath": "staticwebassets\\images\\Notification.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\PhotoUpload.svg",
+      "PackagePath": "staticwebassets\\images\\PhotoUpload.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Projects-icon.svg",
+      "PackagePath": "staticwebassets\\images\\Projects-icon.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Search.svg",
+      "PackagePath": "staticwebassets\\images\\Search.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Setting.svg",
+      "PackagePath": "staticwebassets\\images\\Setting.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Settings.svg",
+      "PackagePath": "staticwebassets\\images\\Settings.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\Vector 6.svg",
+      "PackagePath": "staticwebassets\\images\\Vector 6.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\admin-bg.svg",
+      "PackagePath": "staticwebassets\\images\\admin-bg.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\align-center.svg",
+      "PackagePath": "staticwebassets\\images\\align-center.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\alpha-logotype-symbol.svg",
+      "PackagePath": "staticwebassets\\images\\alpha-logotype-symbol.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\avatar-male.svg",
+      "PackagePath": "staticwebassets\\images\\avatar-male.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\avatar.svg",
+      "PackagePath": "staticwebassets\\images\\avatar.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\avatar1.svg",
+      "PackagePath": "staticwebassets\\images\\avatar1.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\avatar10.svg",
+      "PackagePath": "staticwebassets\\images\\avatar10.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\avatar2.svg",
+      "PackagePath": "staticwebassets\\images\\avatar2.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\avatar4.svg",
+      "PackagePath": "staticwebassets\\images\\avatar4.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\avatar9.svg",
+      "PackagePath": "staticwebassets\\images\\avatar9.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\bold.svg",
+      "PackagePath": "staticwebassets\\images\\bold.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\calendar.svg",
+      "PackagePath": "staticwebassets\\images\\calendar.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\contacts-icon.svg",
+      "PackagePath": "staticwebassets\\images\\contacts-icon.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\default-avatar.png",
+      "PackagePath": "staticwebassets\\images\\default-avatar.png"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\default-project-icon.svg",
+      "PackagePath": "staticwebassets\\images\\default-project-icon.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\delete-icon.svg",
+      "PackagePath": "staticwebassets\\images\\delete-icon.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\edit-icon.svg",
+      "PackagePath": "staticwebassets\\images\\edit-icon.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\google.svg",
+      "PackagePath": "staticwebassets\\images\\google.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\icon-link.svg",
+      "PackagePath": "staticwebassets\\images\\icon-link.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\italic.svg",
+      "PackagePath": "staticwebassets\\images\\italic.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\search-icon.svg",
+      "PackagePath": "staticwebassets\\images\\search-icon.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\two dots.svg",
+      "PackagePath": "staticwebassets\\images\\two dots.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\underline.svg",
+      "PackagePath": "staticwebassets\\images\\underline.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\images\\upload-icon.svg",
+      "PackagePath": "staticwebassets\\images\\upload-icon.svg"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\js\\admin-settings.js",
+      "PackagePath": "staticwebassets\\js\\admin-settings.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\js\\validation.js",
+      "PackagePath": "staticwebassets\\js\\validation.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\jquery\\dist\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.map"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\microsoft\\signalr\\dist\\browser\\signalr.js",
+      "PackagePath": "staticwebassets\\lib\\microsoft\\signalr\\dist\\browser\\signalr.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\microsoft\\signalr\\dist\\browser\\signalr.min.js",
+      "PackagePath": "staticwebassets\\lib\\microsoft\\signalr\\dist\\browser\\signalr.min.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\microsoft\\signalr\\signalr.js",
+      "PackagePath": "staticwebassets\\lib\\microsoft\\signalr\\signalr.js"
+    },
+    {
+      "Id": "C:\\VSC\\WebApp\\AlphaV2\\wwwroot\\lib\\microsoft\\signalr\\signalr.min.js",
+      "PackagePath": "staticwebassets\\lib\\microsoft\\signalr\\signalr.min.js"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.AlphaV2.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.AlphaV2.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.AlphaV2.props",
+      "PackagePath": "build\\AlphaV2.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.AlphaV2.props",
+      "PackagePath": "buildMultiTargeting\\AlphaV2.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.AlphaV2.props",
+      "PackagePath": "buildTransitive\\AlphaV2.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

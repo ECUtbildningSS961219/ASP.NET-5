@@ -1,0 +1,1007 @@
+﻿
+.dark {
+    --dark-text-100: #ffffff;
+    --dark-text-200: #e0e0e0;
+    --dark-text-300: #a0a0a0;
+    
+    --dark-bg-100: #121212;
+    --dark-bg-200: #1e1e1e;
+    --dark-bg-300: #2d2d2d;
+    --dark-bg-400: #3d3d3d;
+    
+    --dark-border-100: #333333;
+    --dark-border-200: #404040;
+    
+    --darkaccent: #2d99ff;
+    --blue-accent: #2d99ff;
+    --red: #ff6640;
+    --green: #31d482;
+    --purple: #826af9;
+
+    --status-completed: rgba(255, 102, 64, 0.2);
+    --status-progress: rgba(45, 153, 255, 0.2);
+}
+
+.dark {
+    color: var(--dark-text-100);
+    background-color: var(--dark-bg-100);
+}
+
+.dark .header {
+    background-color: var(--dark-bg-200);
+    border-bottom: 1px solid var(--dark-border-100);
+}
+
+.dark .header-actions {
+    background-color: transparent;
+}
+
+.dark .header .header-image:not(.profile-avatar),
+.dark .header .search-wrapper .search-icon,
+.dark .header .header-actions img:not(.profile-avatar),
+.dark .header .notification-icon,
+.dark .header .settings-icon {
+    color: var(--dark-text-200) !important;
+    filter: invert(0.8) !important;
+    opacity: 0.8;
+    transition: all 0.2s ease;
+}
+
+.dark .header .header-image:not(.profile-avatar):hover,
+.dark .header .search-wrapper .search-icon:hover,
+.dark .header .header-actions img:not(.profile-avatar):hover,
+.dark .header .notification-icon:hover,
+.dark .header .settings-icon:hover {
+    color: var(--dark-text-100) !important;
+    filter: invert(1) !important;
+    opacity: 1;
+}
+
+.dark .header img[src*="notification"],
+.dark .header img[src*="search"] {
+    filter: invert(0.8) !important;
+    opacity: 0.8;
+    transition: all 0.2s ease;
+}
+
+.dark .header img[src*="notification"]:hover,
+.dark .header img[src*="search"]:hover {
+    filter: invert(1) !important;
+    opacity: 1;
+}
+
+.dark .profile-avatar {
+    filter: none !important;
+    opacity: 1 !important;
+    border: 2px solid var(--dark-border-100);
+}
+
+.dark .search-wrapper {
+    background-color: var(--dark-bg-200);
+    border-radius: 8px;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dark .search-wrapper input {
+    background-color: transparent !important;
+    color: var(--dark-text-100);
+    border: none;
+}
+
+.dark .search-wrapper input::placeholder {
+    color: var(--dark-text-300);
+}
+
+.dark .header .fa-regular,
+.dark .header .fa-solid,
+.dark .header i[class*="fa-"] {
+    color: var(--dark-text-200) !important;
+}
+
+.dark .header .fa-regular:hover,
+.dark .header .fa-solid:hover,
+.dark .header i[class*="fa-"]:hover {
+    color: var(--dark-text-100) !important;
+}
+
+.dark .page-header {
+    background-color: transparent;
+    border-bottom: none;
+}
+
+.dark .page-header h1 {
+    color: var(--dark-text-100);
+    font-weight: 600;
+}
+
+.dark .sidebar {
+    background-color: var(--dark-bg-200);
+    border-right: 1px solid var(--dark-border-100);
+}
+
+.dark .nav-link {
+    color: var(--dark-text-200);
+    background-color: transparent;
+}
+
+.dark .nav-link.active {
+    background-color: rgba(45, 153, 255, 0.1);
+    color: var(--blue-accent);
+}
+
+.dark .nav-link:hover {
+    background-color: rgba(45, 153, 255, 0.2);
+    color: var(--blue-accent);
+}
+
+.dark .main {
+    background-color: var(--dark-bg-100);
+}
+
+.dark .form-group {
+    background-color: transparent;
+}
+
+.dark .form-control,
+.dark input:not([type="checkbox"]),
+.dark select,
+.dark textarea {
+    background-color: var(--dark-bg-200);
+    color: var(--dark-text-100);
+    border: 1px solid var(--dark-border-100);
+}
+
+.dark .form-control::placeholder,
+.dark input::placeholder,
+.dark textarea::placeholder {
+    color: var(--dark-text-300) !important;
+    opacity: 1;
+}
+
+.dark .ql-editor {
+    background-color: var(--dark-bg-200);
+    color: var(--dark-text-100);
+}
+
+.dark .ql-editor.ql-blank::before {
+    color: var(--dark-text-300) !important;
+    opacity: 1;
+    font-style: normal;
+}
+
+.dark .form-control:focus {
+    border-color: var(--blue-accent);
+    box-shadow: 0 0 0 2px rgba(45, 153, 255, 0.2);
+}
+
+.dark input[type="checkbox"] {
+    background-color: var(--dark-bg-300);
+    border-color: var(--dark-border-100);
+}
+
+.dark input[type="checkbox"]:checked {
+    background-color: var(--blue-accent);
+    border-color: var(--blue-accent);
+}
+
+.dark .btn {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-100);
+    border-color: var(--dark-border-100);
+}
+
+.dark .btn:hover {
+    background-color: var(--dark-bg-400);
+}
+
+.dark .btn-blue {
+    background-color: var(--blue-accent);
+    color: var(--dark-text-100);
+}
+
+.dark .btn-blue:hover {
+    background-color: var(--darkaccent);
+}
+
+.dark .btn-gray {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-100);
+}
+
+.dark .btn-gray:hover {
+    background-color: var(--dark-bg-400);
+}
+
+.dark .btn-submit {
+    background-color: var(--blue-accent);
+    color: var(--dark-text-100);
+}
+
+.dark .btn-submit:hover {
+    background-color: var(--darkaccent);
+}
+
+.dark .member-card,
+.dark .project-card {
+    background-color: var(--dark-bg-200);
+    border: 1px solid var(--dark-border-100);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.dark .member-card:hover,
+.dark .project-card:hover {
+    background-color: var(--dark-bg-300);
+}
+
+.dark .card-header {
+    background-color: var(--dark-bg-300);
+}
+
+.dark .member-avatar,
+.dark .project-icon {
+    border: 2px solid var(--dark-border-100);
+    background-color: var(--dark-bg-300);
+}
+
+.dark .member-avatar img,
+.dark .project-icon img {
+    opacity: 0.9;
+}
+
+.dark .name,
+.dark .jobtitle,
+.dark .email,
+.dark .phone {
+    color: var(--dark-text-100);
+}
+
+.dark .role {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-100);
+}
+
+.dark .dropdown-menu {
+    background-color: var(--dark-bg-200);
+    border: 1px solid var(--dark-border-100);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.dark .dropdown-item {
+    color: var(--dark-text-200);
+}
+
+.dark .dropdown-item:hover {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-100);
+}
+    .dark .dropdown-content {
+        color: var(--dark-text-200);
+        background-color: var(--dark-bg-200);
+    }
+.dark .dropdown-content a.delete-btn {
+    background-color: rgba(255, 102, 64, 0.1);
+    color: var(--red);
+}
+
+.dark .dropdown-content a.delete-btn:hover {
+    background-color: rgba(255, 102, 64, 0.2);
+    color: var(--red-dark);
+}
+
+.dark .modal {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.dark .modal-content {
+    background-color: var(--dark-bg-200);
+    border: 1px solid var(--dark-border-100);
+}
+
+.dark .modal-header {
+    background-color: var(--dark-bg-200);
+    border-bottom: 1px solid var(--dark-border-100);
+}
+
+.dark .modal-header h2 {
+    color: var(--dark-text-100);
+}
+
+.dark .modal-body {
+    background-color: transparent;
+}
+
+.dark .modal-close {
+    color: var(--dark-text-300);
+}
+
+.dark .modal-close:hover {
+    color: var(--dark-text-100);
+}
+
+.dark .search-results {
+    background-color: var(--dark-bg-200);
+    border: 1px solid var(--dark-border-100);
+}
+
+.dark .search-result-item {
+    color: var(--dark-text-200);
+}
+
+.dark .search-result-item:hover {
+    background-color: var(--dark-bg-300);
+}
+
+.dark .search-result-title {
+    color: var(--dark-text-100);
+}
+
+.dark .search-result-description {
+    color: var(--dark-text-300);
+}
+
+.dark .chat-modal {
+    background-color: var(--dark-bg-200);
+    border: 1px solid var(--dark-border-100);
+}
+
+.dark .chat-header {
+    background-color: var(--dark-bg-300);
+    border-bottom: 1px solid var(--dark-border-100);
+}
+
+.dark .chat-messages {
+    background-color: var(--dark-bg-200);
+}
+
+.dark .message.sent {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-100);
+}
+
+.dark .message.received {
+    background-color: var(--dark-bg-400);
+    color: var(--dark-text-100);
+}
+
+.dark .chat-input {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-100);
+    border: 1px solid var(--dark-border-100);
+}
+
+.dark .admin-settings-container {
+    background-color: var(--dark-bg-100);
+    color: var(--dark-text-100);
+}
+
+.dark .admin-settings-header {
+    background-color: var(--dark-bg-200);
+    border-bottom: 1px solid var(--dark-border-100);
+}
+
+.dark .admin-table {
+    background-color: var(--dark-bg-200);
+    border: 1px solid var(--dark-border-100);
+}
+
+.dark .admin-table th {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-100);
+    border-bottom: 1px solid var(--dark-border-100);
+}
+
+.dark .admin-table td {
+    color: var(--dark-text-200);
+    border-bottom: 1px solid var(--dark-border-200);
+}
+
+.dark .admin-table tr:hover {
+    background-color: var(--dark-bg-300);
+}
+
+.dark .notification {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-100);
+}
+
+.dark .notification.success {
+    background-color: rgba(49, 212, 130, 0.2);
+    color: var(--green);
+    border-left: 4px solid var(--green);
+}
+
+.dark .notification.error {
+    background-color: rgba(255, 102, 64, 0.2);
+    color: var(--red);
+    border-left: 4px solid var(--red);
+}
+
+.dark .notification.info {
+    background-color: rgba(45, 153, 255, 0.2);
+    color: var(--blue-accent);
+    border-left: 4px solid var(--blue-accent);
+}
+
+.dark .terms-group {
+    color: var(--dark-text-200);
+}
+
+.dark .terms-group a {
+    color: var(--blue-accent);
+}
+
+.dark .terms-group a:hover {
+    color: var(--darkaccent);
+}
+
+.dark .terms-popup {
+    background-color: var(--dark-bg-200);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.dark .terms-popup p {
+    color: var(--dark-text-100);
+}
+
+.dark .terms-popup-close {
+    color: var(--dark-text-300);
+}
+
+.dark .terms-popup-close:hover {
+    color: var(--dark-text-100);
+}
+
+.dark .member-input-wrapper {
+    background-color: var(--dark-bg-300);
+}
+
+.dark .selected-members {
+    background-color: var(--dark-bg-300);
+    border-color: var(--dark-border-100);
+}
+
+.dark .member-token {
+    background-color: var(--dark-bg-400);
+    color: var(--dark-text-100);
+}
+
+.dark .member-token:hover {
+    background-color: var(--dark-bg-300);
+}
+
+.dark .member-search-input {
+    background-color: transparent;
+    color: var(--dark-text-100);
+}
+
+.dark .member-suggestions {
+    background-color: var(--dark-bg-200);
+    border: 1px solid var(--dark-border-100);
+}
+
+.dark .suggestion-item {
+    color: var(--dark-text-200);
+}
+
+.dark .suggestion-item:hover {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-100);
+}
+
+.dark .date-of-birth-container select {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-100);
+    border-color: var(--dark-border-100);
+}
+
+.dark .date-of-birth-container select:focus {
+    border-color: var(--blue-accent);
+}
+
+.dark .project-tabs {
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.dark .tab-button {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-200);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.dark .tab-button:hover {
+    background-color: var(--dark-bg-400);
+    color: var(--dark-text-100);
+}
+
+.dark .tab-button.active {
+    background-color: var(--blue-accent);
+    color: var(--dark-text-100);
+}
+
+.dark .home-hero {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    color: var(--dark-text-100);
+}
+
+
+.dark .home-content h1,
+.dark .home-content .lead,
+.dark .home-content p {
+    color: var(--dark-text-100);
+}
+
+.dark .admin-login-container {
+    background-color: var(--dark-bg-200);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.dark .admin-login-left {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    color: var(--dark-text-100);
+}
+
+.dark .admin-login-right {
+    background-color: var(--dark-bg-200);
+}
+
+.dark .btn-google {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-100);
+    border-color: var(--dark-border-100);
+}
+
+.dark .btn-google:hover {
+    background-color: var(--dark-bg-400);
+}
+
+.dark .or-separator {
+    color: var(--dark-text-300);
+}
+
+.dark .or-separator::before,
+.dark .or-separator::after {
+    border-bottom: 1px solid var(--dark-border-100);
+}
+
+.dark .form-footer {
+    color: var(--dark-text-300);
+}
+
+.dark .form-footer a {
+    color: var(--blue-accent);
+}
+
+.dark .form-footer a:hover {
+    color: var(--darkaccent);
+}
+
+.dark .password-toggle-btn {
+    color: var(--dark-text-300);
+}
+
+.dark .password-toggle-btn:hover {
+    color: var(--dark-text-100);
+}
+
+.dark .alert-notification {
+    background-color: var(--dark-bg-300);
+    border: 1px solid var(--dark-border-100);
+}
+
+.dark .alert-notification.error {
+    background-color: rgba(255, 102, 64, 0.2);
+    color: var(--red);
+    border-color: var(--red);
+}
+
+.dark .alert-notification.success {
+    background-color: rgba(49, 212, 130, 0.2);
+    color: var(--green);
+    border-color: var(--green);
+}
+
+.dark .project-modal {
+    background-color: var(--dark-bg-200);
+}
+
+.dark .project-modal .form-group,
+.dark .project-modal .form-row {
+    background-color: transparent;
+}
+
+.dark .project-modal .project-icon-preview {
+    border-color: var(--dark-border-100);
+}
+
+.dark .date-input {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-100);
+    border-color: var(--dark-border-100);
+}
+
+.dark .date-input:focus {
+    border-color: var(--blue-accent);
+}
+
+.flatpickr-calendar {
+    background: var(--dark-bg-200);
+    border: 1px solid var(--dark-border-100);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.flatpickr-day {
+    color: var(--dark-text-200);
+}
+
+.flatpickr-day.selected {
+    background: var(--blue-accent);
+    border-color: var(--blue-accent);
+    color: var(--dark-text-100);
+}
+
+.flatpickr-day:hover {
+    background: var(--dark-bg-300);
+    color: var(--dark-text-100);
+}
+
+.flatpickr-day.today {
+    border-color: var(--blue-accent);
+}
+
+.flatpickr-day.today:hover {
+    background: var(--dark-bg-300);
+    color: var(--dark-text-100);
+}
+
+.flatpickr-months .flatpickr-month {
+    background: var(--dark-bg-200);
+    color: var(--dark-text-100);
+}
+
+.flatpickr-current-month .flatpickr-monthDropdown-months {
+    color: var(--dark-text-100);
+}
+
+.flatpickr-weekday {
+    color: var(--dark-text-200);
+}
+
+.flatpickr-time input {
+    color: var(--dark-text-100);
+}
+
+.flatpickr-time .flatpickr-time-separator {
+    color: var(--dark-text-200);
+}
+
+.dark .input-group {
+    background-color: var(--dark-bg-300);
+}
+
+.dark .input-group-text {
+    color: var(--dark-text-300);
+}
+
+.dark .input-group input {
+    background-color: transparent;
+    color: var(--dark-text-100);
+}
+
+.dark .edit-member-input-wrapper {
+    background-color: var(--dark-bg-300);
+}
+
+.dark .edit-member-input-group {
+    background-color: var(--dark-bg-300);
+    border-color: var(--dark-border-100);
+}
+
+.dark .edit-member-search-input {
+    background-color: transparent;
+    color: var(--dark-text-100);
+}
+
+.dark .edit-member-suggestions {
+    background-color: var(--dark-bg-200);
+    border: 1px solid var(--dark-border-100);
+}
+
+.dark .edit-selected-members {
+    background-color: var(--dark-bg-300);
+}
+
+.dark .edit-member-token {
+    background-color: var(--dark-bg-400);
+    color: var(--dark-text-100);
+}
+
+.dark .edit-member-token:hover {
+    background-color: var(--dark-bg-300);
+}
+
+.dark .edit-token-text {
+    color: var(--dark-text-100);
+}
+
+.dark .edit-remove-btn {
+    color: var(--dark-text-300);
+}
+
+.dark .edit-remove-btn:hover {
+    color: var(--dark-text-100);
+}
+
+.dark .edit-suggestion-item {
+    color: var(--dark-text-200);
+}
+
+.dark .edit-suggestion-item:hover {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-100);
+}
+
+.dark .edit-suggestion-name {
+    color: var(--dark-text-100);
+}
+
+.dark .edit-suggestion-email {
+    color: var(--dark-text-300);
+}
+
+.dark .project-card {
+    background-color: var(--dark-bg-200);
+    border: 1px solid var(--dark-border-100);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.dark .project-card:hover {
+    background-color: var(--dark-bg-300);
+    border-color: var(--dark-border-200);
+}
+
+.dark .project-header {
+    border-bottom: none;
+}
+
+.dark .project-title {
+    color: var(--dark-text-100);
+    font-weight: 600;
+}
+
+.dark .dots-button {
+    color: var(--dark-text-300);
+    background-color: transparent;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.dark .dots-button:hover {
+    color: var(--dark-text-100);
+    background-color: var(--dark-bg-300);
+}
+
+.dark .project-client {
+    color: var(--dark-text-300);
+}
+
+.dark .project-description {
+    color: var(--dark-text-200);
+}
+
+.dark .project-deadline {
+    background-color: var(--status-progress);
+    color: var(--blue-accent);
+}
+
+.dark .project-deadline.completed {
+    background-color: var(--status-completed);
+    color: var(--red);
+}
+
+.dark [class*="weeks left"] {
+    background-color: var(--status-progress);
+    color: var(--blue-accent);
+}
+
+.dark [class*="Completed"] {
+    background-color: var(--status-completed);
+    color: var(--red);
+}
+
+.dark .project-avatars {
+    display: flex;
+    align-items: center;
+    gap: -8px;
+}
+
+.dark .project-avatars .avatar {
+    border: 2px solid var(--dark-bg-200);
+    background-color: var(--dark-bg-300);
+}
+
+.dark .project-avatars .no-members {
+    color: var(--dark-text-300);
+    font-style: italic;
+}
+
+.dark .btn-add-project {
+    background-color: var(--blue-accent);
+    color: var(--dark-text-100);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+}
+
+.dark .btn-add-project:hover {
+    background-color: var(--darkaccent);
+}
+
+.dark [class*="count-badge"] {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-200);
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+.dark .no-members-text {
+    color: var(--dark-text-300);
+    font-style: italic;
+}
+
+.dark .notification-dropdown {
+    background-color: var(--dark-bg-200);
+    border: 1px solid var(--dark-border-100);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.dark .notification-dropdown-inner {
+    background-color: var(--dark-bg-200);
+}
+
+.dark .notification-header {
+    border-bottom: 1px solid var(--dark-border-100);
+}
+
+.dark .notification-title {
+    color: var(--dark-text-100);
+}
+
+.dark .notification-count {
+    background-color: var(--red);
+    color: var(--dark-text-100);
+}
+
+.dark .notification-item {
+    background-color: var(--dark-bg-300);
+}
+
+.dark .notification-item:hover {
+    background-color: var(--dark-bg-400);
+}
+
+.dark .notification-message {
+    color: var(--dark-text-100);
+}
+
+.dark .notification-time {
+    color: var(--dark-text-300);
+}
+
+.dark .settings-dropdown-content {
+    background-color: var(--dark-bg-200);
+    border: 1px solid var(--dark-border-100);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.dark .settings-header {
+    background-color: var(--dark-bg-300);
+}
+
+.dark .settings-name {
+    color: var(--dark-text-100);
+}
+
+.dark .settings-toggle-label,
+.dark .settings-logout-button {
+    color: var(--dark-text-200);
+}
+
+.dark .settings-toggle-label i,
+.dark .settings-logout-button i {
+    color: var(--dark-text-300);
+}
+
+.dark .settings-toggle-label:hover,
+.dark .settings-toggle-label:hover i {
+    color: var(--dark-text-100);
+}
+
+.dark .settings-logout-button {
+    color: var(--red);
+}
+
+.dark .settings-logout-button:hover {
+    background-color: var(--dark-bg-300);
+    color: var(--red);
+}
+
+.dark .profile-dropdown-content {
+    background-color: var(--dark-bg-200);
+    border: 1px solid var(--dark-border-100);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.dark .profile-header {
+    border-bottom: 1px solid var(--dark-border-100);
+}
+
+.dark .profile-name {
+    color: var(--dark-text-100);
+}
+
+.dark .profile-email {
+    color: var(--dark-text-300);
+}
+
+.dark .profile-dropdown-item {
+    color: var(--dark-text-200);
+}
+
+.dark .profile-dropdown-item:hover {
+    background-color: var(--dark-bg-300);
+    color: var(--dark-text-100);
+}
+
+.dark .profile-dropdown-item i {
+    color: var(--dark-text-300);
+}
+
+.dark .profile-dropdown-item:hover i {
+    color: var(--dark-text-200);
+}
+
+.dark .profile-logout-button {
+    color: var(--red);
+}
+
+.dark .profile-logout-button:hover {
+    background-color: var(--dark-bg-300);
+    color: var(--red);
+}
+
+.dark .profile-logout-button i {
+    color: var(--red);
+}
+
+.dark .link-logotype {
+    color: var(--dark-text-100);
+}
+
+.dark .link-logotype a {
+    color: var(--dark-text-100);
+}
+
+.dark .link-logotype:hover,
+.dark .link-logotype a:hover {
+    color: var(--dark-text-100);
+    text-decoration: none;
+}

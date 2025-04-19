@@ -1,0 +1,45 @@
+@model List<Domain.Models.Member>
+@inject Microsoft.AspNetCore.Antiforgery.IAntiforgery Antiforgery
+@{
+    var token = Antiforgery.GetAndStoreTokens(Context).RequestToken;
+}
+
+<div class="modal" id="teamMemberSelectorModal">
+    <input type="hidden" name="__RequestVerificationToken" value="@token" />
+    <div class="modal-content selector-container">
+        <div class="modal-header">
+            <h2>Add Team Member</h2>
+            <span class="close" onclick="closeTeamMemberSelector()">&times;</span>
+        </div>
+        <div class="modal-body selector-content">
+            @if (!Model.Any())
+            {
+                <div class="no-members-message">
+                    <p>All team members are already assigned to this project.</p>
+                </div>
+            }
+            else
+            {
+                <div class="members-selector-list">
+                    @foreach (var member in Model)
+                    {
+                        <div class="member-selector-item" data-member-id="@member.Id">
+                            <div class="member-selector-info">
+                                <img src="@(string.IsNullOrEmpty(member.ProfileImage) ? "/images/avatar-male.svg" : member.ProfileImage)" 
+                                     alt="@($"{member.FirstName} {member.LastName}")" 
+                                     class="member-selector-avatar" />
+                                <div class="member-selector-details">
+                                    <h3 class="member-selector-name">@($"{member.FirstName} {member.LastName}")</h3>
+                                    <p class="member-selector-jobtitle">@member.JobTitle</p>
+                                </div>
+                            </div>
+                            <button class="btn btn-blue btn-sm" onclick="selectTeamMember('@member.Id', '@ViewBag.ProjectId')">
+                                Add
+                            </button>
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+    </div>
+</div>

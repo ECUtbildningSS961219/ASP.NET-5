@@ -1,0 +1,67 @@
+﻿@model IEnumerable<Domain.Models.Member>
+@using Domain.Models
+
+@{
+    ViewData["Title"] = "Team Members";
+}
+
+<section id="members">
+    <div class="page-header">
+        <h1>@ViewData["Title"]</h1>
+        <button class="btn btn-blue btn-add" onclick="openAddMemberModal()">Add Member</button>
+    </div>
+
+    <div class="members-grid">
+        @if (Model != null)
+        {
+            @foreach (var member in Model)
+            {
+                <div class="member-card" data-id="@member.Id">
+                    <div class="card-header">
+                        <button class="dots-button" onclick="toggleDropdown('@member.Id')">
+                            <i class="fa-solid fa-ellipsis"></i>
+                        </button>
+                        <div class="dropdown-wrapper" id="dropdown-@member.Id" style="display: none;">
+                            <div class="dropdown-menu">
+                                <button class="dropdown-item" onclick="openEditMemberModal('@member.Id')">
+                                    <i class="fa-regular fa-pen-to-square"></i>
+                                    Edit
+                                </button>
+                                <button class="dropdown-item delete" onclick="deleteMember('@member.Id')">
+                                    <i class="fa-regular fa-trash-can"></i>
+                                    Delete
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="avatar-wrapper">
+                        <img src="@(string.IsNullOrEmpty(member.ProfileImage) ? "/images/avatar-male.svg" : "/uploads/" + member.ProfileImage)"
+                             alt="@member.FirstName @member.LastName" class="member-avatar" />
+                    </div>
+
+                    <h4 class="name">@member.FirstName @member.LastName</h4>
+                    <div class="role">@member.JobTitle</div>
+                    <div class="email">@member.Email</div>
+                    <div class="phone">@member.Phone</div>
+                    <button class="message-btn" onclick="openChatModal('@member.Id', '@(member.FirstName) @(member.LastName)')">
+                        <i class="fa-regular fa-message"></i>
+                        Message
+                    </button>
+                </div>
+            }
+        }
+    </div>
+    <div id="editMemberModalContainer"></div>
+
+</section>
+
+<partial name="Partials/_AddMemberPartial" model="new AddMemberFormModel()" />
+<partial name="Partials/_EditMemberPartial" model="new AddMemberFormModel()" />
+<partial name="Partials/_ChatModal" />
+
+@section Scripts {
+    <script src="~/lib/microsoft/signalr/dist/browser/signalr.min.js"></script>
+}
+
+<meta name="user-id" content="@User.FindFirst(System.Security.Claims.ClaimTypes.NameIdentifier)?.Value" />

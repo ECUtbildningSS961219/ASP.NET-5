@@ -1,0 +1,142 @@
+﻿@model MemberSignUpForm
+
+@{
+    Layout = "_Layout_CenterScreen";
+    ViewData["Title"] = "Sign Up";
+}
+
+<div class="wrapper-centerscreen">
+    <div id="signup">
+        <h1>Create Account</h1>
+        <form asp-controller="Auth" asp-action="SignUp" method="post">
+            <div class="form-row">
+                <div class="form-group half">
+                <label asp-for="FirstName">Firstname</label>
+                <input asp-for="FirstName" type="firstname" placeholder="Your firstname" />
+                <span asp-validation-for="FirstName" class="text-danger"></span>
+            </div>
+                <div class="form-group half">
+                <label asp-for="LastName">Lastname</label>
+                <input asp-for="LastName" type="lastname" placeholder="Your lastname" />
+                <span asp-validation-for="LastName" class="text-danger"></span>
+            </div>
+            </div>
+            <div class="form-group">
+                <label asp-for="Email">Email</label>
+                <input asp-for="Email" type="email" placeholder="Your email" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Password">Password</label>
+                <div class="password-input-wrapper">
+                    <input asp-for="Password" type="password" placeholder="Enter your password" />
+                    <button type="button" class="password-toggle-btn" onclick="togglePassword('Password')">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <span asp-validation-for="Password" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ConfirmPassword">Confirm Password</label>
+                <div class="password-input-wrapper">
+                    <input asp-for="ConfirmPassword" type="password" placeholder="Confirm your password" />
+                    <button type="button" class="password-toggle-btn" onclick="togglePassword('ConfirmPassword')">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+            </div>
+            <div class="terms-group">
+                <input type="checkbox" id="terms" name="terms" required />
+                <label for="terms">I agree to the <a href="#" id="terms-link">Terms and Conditions</a></label>
+            </div>
+            @if (ViewBag.Error != null)
+            {
+                <div class="alert-notification error">
+                    @ViewBag.Error
+                </div>
+            }
+            @if (ViewBag.Success != null)
+            {
+                <div class="alert-notification success">
+                    @ViewBag.Success
+                </div>
+            }
+            <button type="submit" class="btn-submit">Sign Up</button>
+        </form>
+        <div class="or-separator">
+            <span>or</span>
+        </div>
+        <a asp-controller="Auth" asp-action="GoogleLogin" class="btn-google">
+            <img src="~/images/google.svg" alt="Google" />
+            Sign up with Google
+        </a>
+        <div class="form-footer">
+            Already have an account? <a asp-controller="Auth" asp-action="AdminLogin">Login</a>
+        </div>
+    </div>
+</div>
+
+
+<div id="terms-modal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2>Terms and Conditions</h2>
+            <button class="modal-close" id="close-terms">&times;</button>
+        </div>
+        <div class="modal-body">
+            <h2>1. Acceptance of Terms</h2>
+            <p>Hoc ministerium ingrediens et utens, pactum inter nos tacite firmatur.</p>
+            
+            <h2>2. User Registration</h2>
+            <p>Veritatem integramque notitiam tradere oportet, cum novum nomen sub sole conscribitur.</p>
+            
+            <h2>3. Privacy Policy</h2>
+            <p>Quidquid hic agis, legibus nostris de secreto custoditur et servatur.</p>
+            
+            <h2>4. Limitations of Liability</h2>
+            <p>Si quid mali casu eveniat, a culpa nostra manus lavamus.</p>
+            
+            <h2>5. Changes to Terms</h2>
+            <p>Tempore fluente, verba haec mutare possumus, sicut ventus folia movet.</p>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <button id="accept-terms" class="btn btn-blue btn-submit full-width">Accept</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const termsLink = document.getElementById('terms-link');
+            const termsModal = document.getElementById('terms-modal');
+            const closeTerms = document.getElementById('close-terms');
+            const acceptTerms = document.getElementById('accept-terms');
+            const termsCheckbox = document.getElementById('terms');
+            
+            termsLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                termsModal.style.display = 'flex';
+            });
+            
+            closeTerms.addEventListener('click', function() {
+                termsModal.style.display = 'none';
+            });
+            
+            acceptTerms.addEventListener('click', function() {
+                termsModal.style.display = 'none';
+                termsCheckbox.checked = true;
+            });
+            
+            window.addEventListener('click', function(e) {
+                if (e.target === termsModal) {
+                    termsModal.style.display = 'none';
+                }
+            });
+        });
+    </script>
+}
+
